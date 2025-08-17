@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Vai dormir Maria Eduarda</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-family: Arial, sans-serif;
+            font-size: 3em;
+            text-align: center;
+            background-color: black;
+            transition: background-color 0.1s;
+        }
+    </style>
+</head>
+<body>
+    Vai dormir Maria Eduarda kakakak
+
+    <script>
+        // Faz a tela piscar
+        let isBlack = true;
+        setInterval(() => {
+            document.body.style.backgroundColor = isBlack ? 'white' : 'black';
+            document.body.style.color = isBlack ? 'black' : 'white';
+            isBlack = !isBlack;
+        }, 200); // troca a cada 200ms
+    </script>
+</body>
+</html>
